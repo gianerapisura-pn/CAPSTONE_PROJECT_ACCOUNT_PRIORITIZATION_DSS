@@ -1,0 +1,28 @@
+{
+    "status":  "PASS",
+    "updated_notes":  26,
+    "archive_members":  1237,
+    "changed_members":  [
+                            "PESLC_MASTER_DEFENSE_REVIEWER/01_STUDY_ANALYTICS/01_DATA/01_ACCOUNTS/account_master_provenance.csv",
+                            "PESLC_MASTER_DEFENSE_REVIEWER/01_STUDY_ANALYTICS/05_QA/file_inventory.csv",
+                            "PESLC_MASTER_DEFENSE_REVIEWER/01_STUDY_ANALYTICS/05_QA/master_manifest.csv",
+                            "PESLC_MASTER_DEFENSE_REVIEWER/09_PACKAGE_QA/MASTER_MANIFEST.csv"
+                        ],
+    "unchanged_members":  1233,
+    "all_non_note_provenance_fields_unchanged":  true,
+    "code_comments_datasets_and_results_byte_identical":  true,
+    "phrase_occurrences":  0,
+    "bytes":  22553280,
+    "md5":  "08f87bc54a0046f1748a8aa7827b584f",
+    "sha256":  "27c2abcd50d9a5cbd85810e19adcf1d14aadffaa13fb0b94c5641a9d74b17ac8",
+    "final_note":  "PESLC client confirmed retention of the existing Business Category and Primary Business Type. Business Category follows the controlled type-to-category mapping.",
+    "production_publication":  "349e8492-d8b1-478a-bbb5-6ca9a6b25b02",
+    "production_status":  "PASS",
+    "current_source_note_mismatches":  0,
+    "current_source_phrase_occurrences":  0,
+    "analytical_clone_equality_checks":  11,
+    "protected_table_equality_checks":  6,
+    "historical_publications_unchanged":  true,
+    "drive_replacement_hash_verified":  true,
+    "paper_and_docs_edited":  false
+}
