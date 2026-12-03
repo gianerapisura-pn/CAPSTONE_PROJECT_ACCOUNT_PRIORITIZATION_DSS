@@ -1,0 +1,28 @@
+{
+  "scope": "Business Category and Primary Business Type source metadata",
+  "archive_status": "PASS",
+  "archive_members": 1237,
+  "updated_provenance_records": 43,
+  "client_confirmation_records": 33,
+  "external_link_records": 51,
+  "unchanged_archive_members": 1232,
+  "classification_labels_unchanged": true,
+  "code_comments_workbooks_and_analytical_outputs_unchanged": true,
+  "replaced_urls_remaining_in_delivered_archive": 0,
+  "archive_sha256": "d472dfa59a9b0b83195c01681f7c5cb2288bf82248c7881385c0016b0024ceca",
+  "archive_bytes": 22553339,
+  "drive_in_place_replacement_verified": true,
+  "backend_regression": {
+    "passed": 34,
+    "failed": 0,
+    "skipped": 0,
+    "reported_warnings": 0
+  },
+  "staging_publication_validation": {
+    "status": "PASS",
+    "tables_checked": 11,
+    "persistent_changes": false
+  },
+  "production_update": "NOT_APPLIED; exact source-only publication awaits explicit approval after automatic review rejection",
+  "paper_and_docs_edited": false
+}
