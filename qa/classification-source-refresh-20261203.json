@@ -1,28 +1,114 @@
 {
-  "scope": "Business Category and Primary Business Type source metadata",
-  "archive_status": "PASS",
-  "archive_members": 1237,
-  "updated_provenance_records": 43,
-  "client_confirmation_records": 33,
-  "external_link_records": 51,
-  "unchanged_archive_members": 1232,
-  "classification_labels_unchanged": true,
-  "code_comments_workbooks_and_analytical_outputs_unchanged": true,
-  "replaced_urls_remaining_in_delivered_archive": 0,
-  "archive_sha256": "d472dfa59a9b0b83195c01681f7c5cb2288bf82248c7881385c0016b0024ceca",
-  "archive_bytes": 22553339,
-  "drive_in_place_replacement_verified": true,
-  "backend_regression": {
-    "passed": 34,
-    "failed": 0,
-    "skipped": 0,
-    "reported_warnings": 0
-  },
-  "staging_publication_validation": {
-    "status": "PASS",
-    "tables_checked": 11,
-    "persistent_changes": false
-  },
-  "production_update": "NOT_APPLIED; exact source-only publication awaits explicit approval after automatic review rejection",
-  "paper_and_docs_edited": false
+    "scope":  "Business Category and Primary Business Type source metadata",
+    "archive_status":  "PASS",
+    "archive_members":  1237,
+    "updated_provenance_records":  43,
+    "client_confirmation_records":  33,
+    "external_link_records":  51,
+    "unchanged_archive_members":  1232,
+    "classification_labels_unchanged":  true,
+    "code_comments_workbooks_and_analytical_outputs_unchanged":  true,
+    "replaced_urls_remaining_in_delivered_archive":  0,
+    "archive_sha256":  "d472dfa59a9b0b83195c01681f7c5cb2288bf82248c7881385c0016b0024ceca",
+    "archive_bytes":  22553339,
+    "drive_in_place_replacement_verified":  true,
+    "backend_regression":  {
+                               "passed":  34,
+                               "failed":  0,
+                               "skipped":  0,
+                               "reported_warnings":  0
+                           },
+    "staging_publication_validation":  {
+                                           "status":  "PASS",
+                                           "tables_checked":  11,
+                                           "persistent_changes":  false
+                                       },
+    "production_update":  {
+                              "scope":  "Business classification source metadata only",
+                              "status":  "PASS",
+                              "updated_accounts":  43,
+                              "verified_account_sources":  84,
+                              "source_mismatches":  0,
+                              "previous_run_id":  "c0be8fdb-1163-494f-8bba-289f628ef13f",
+                              "published_run_id":  "16e000d5-06db-4d4b-8b5f-ecc0c5530555",
+                              "analytical_payload_readback":  [
+                                                                  {
+                                                                      "table_name":  "model_runs",
+                                                                      "prior_rows":  1,
+                                                                      "current_rows":  1,
+                                                                      "unchanged_payload":  true
+                                                                  },
+                                                                  {
+                                                                      "table_name":  "account_priority_results",
+                                                                      "prior_rows":  83,
+                                                                      "current_rows":  83,
+                                                                      "unchanged_payload":  true
+                                                                  },
+                                                                  {
+                                                                      "table_name":  "sensitivity_results",
+                                                                      "prior_rows":  4,
+                                                                      "current_rows":  4,
+                                                                      "unchanged_payload":  true
+                                                                  },
+                                                                  {
+                                                                      "table_name":  "fact_account_rfm",
+                                                                      "prior_rows":  84,
+                                                                      "current_rows":  84,
+                                                                      "unchanged_payload":  true
+                                                                  },
+                                                                  {
+                                                                      "table_name":  "fact_historical_settlement",
+                                                                      "prior_rows":  84,
+                                                                      "current_rows":  84,
+                                                                      "unchanged_payload":  true
+                                                                  },
+                                                                  {
+                                                                      "table_name":  "business_baseline_results",
+                                                                      "prior_rows":  9,
+                                                                      "current_rows":  9,
+                                                                      "unchanged_payload":  true
+                                                                  },
+                                                                  {
+                                                                      "table_name":  "fact_sensitivity_analysis",
+                                                                      "prior_rows":  33200,
+                                                                      "current_rows":  33200,
+                                                                      "unchanged_payload":  true
+                                                                  },
+                                                                  {
+                                                                      "table_name":  "critic_influence_results",
+                                                                      "prior_rows":  83,
+                                                                      "current_rows":  83,
+                                                                      "unchanged_payload":  true
+                                                                  },
+                                                                  {
+                                                                      "table_name":  "ranking_backtests",
+                                                                      "prior_rows":  1,
+                                                                      "current_rows":  1,
+                                                                      "unchanged_payload":  true
+                                                                  },
+                                                                  {
+                                                                      "table_name":  "future_transaction_predictions",
+                                                                      "prior_rows":  83,
+                                                                      "current_rows":  83,
+                                                                      "unchanged_payload":  true
+                                                                  },
+                                                                  {
+                                                                      "table_name":  "fact_account_context",
+                                                                      "prior_rows":  84,
+                                                                      "current_rows":  84,
+                                                                      "unchanged_payload":  true
+                                                                  }
+                                                              ],
+                              "protected_tables_unchanged_at_commit":  6,
+                              "previous_context_snapshot_unchanged_at_commit":  true,
+                              "classification_and_status_fields_unchanged":  true,
+                              "publication_warnings":  [
+
+                                                       ],
+                              "publication_errors":  [
+
+                                                     ],
+                              "current_context_matches_dim_account":  true
+                          },
+    "paper_and_docs_edited":  false
 }
